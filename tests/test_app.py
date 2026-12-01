@@ -13,7 +13,7 @@ def client():
 
 
 def test_health_status(client):
-    assert client.get("/health").status_code == 500
+    assert client.get("/health").status_code == 200
 
 
 def test_health_body(client):
